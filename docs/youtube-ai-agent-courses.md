@@ -2,7 +2,7 @@
 
 > **范围**：面向有软件工程基础、但刚开始系统学习 AI Agent 的学习者；优先 **General-purpose AI Agent Engineering** 的短视频，而非 Voice / Vision / Multimodal 专项。与仅收录大学课程的 `docs/university-ai-agent-courses.md` 严格分离。
 >
-> **更新日期** 2026-12-04 · **版本** v1.17 · **状态** 新增 1 节架构选型短课，共 32 节。新增条目已完成核验，原有 31 节保留 `Needs Review` 状态。
+> **更新日期** 2026-12-05 · **版本** v1.18 · **状态** 本轮新增 5 节、校正 9 节旧课的时长和 2 个旧标题，共 37 节。原有 32 节均可访问，技术状态按各条目的核验记录维护。
 >
 > **唯一维护路径**：`diego-king/ai-agent-knowledge` / `main` / `docs/youtube-ai-agent-courses.md`。每次提交前读取最新全文与 blob SHA，原路径合并，不创建副本。
 
@@ -68,7 +68,7 @@
 - 证实技术错误、API 已不兼容、视频失效或有显著更好的重复替代课程时，将条目从当前 Topic 主推荐移到归档，记录 YouTube ID、**原始发布日期**、具体过时原因、替代课程（可用时），并永久保留 HeyGen 已翻译 ID 去重记录。
 - 每月报告新增、过时、归档和替代数量；对内容是否准确的判断可以写在维护报告或状态说明，但**不新增任何视频日期列**。
 
-## 2. 按 Topic 的 32 节短课索引
+## 2. 按 Topic 的 37 节短课索引
 
 **原始 21 节的历史统计**：AI Agent Crash Course 11、Modern AI Agents 6、The Agent Factory 3、The Omni App 1；其中 18 节 ≤20 分钟，3 节 >20 分钟。**这 3 节超时视频已从当前 Markdown 视频列表及推荐引用移除**。此前另新增 **4 节候选（RAG 2 + Graph 2）**；此前手动扩充 **8 节 RAG 候选**，按 ≤20 分钟硬标准去除 3 节超时视频后，加上 1 节新核对的 Loop Engineering 短课后，共 **31 节**，其中 RAG 主题共 10 节；精确时长未确认时保持待核，不计入原始 21 节统计。本次专题人工补录不改变每月例行更新优先最多 5 节的规则。**此前 31 节按所记载时长均 ≤20:00。** 近似时长仍需官方核验，若实测超时即移除。该批仍为候选，**元数据状态为 `Needs Review`（最后候选整理 2026-11-07）**；部分视频链接和时长已交叉核对，但并非全部完成 YouTube 官方页面/发布日期核验，不应错误展示为正式“已验证”。
 
@@ -95,7 +95,7 @@
 
 ### 2.2A Loop & Graph Engineering（Architecture 子主题）
 
-判断何时采用 Graph Workflow，先看 [§2.2 的架构选型课](#22-agent-architecture)。
+判断何时采用 Graph Workflow，先看 [§2.2 的架构选型课](#22-agent-architecture)。 想比较执行流程图与用于检索的 Knowledge Graph，可接着看 [§2.6 的 GraphRAG 选型课](#26-rag--agentic-rag)。
 
 Agent Loop 负责迭代决策与工具调用；Graph 定义 Nodes、Edges、Router、Fan-out / Join 等显式流程。**以下为新增候选，原有 2.1 的 Loop Patterns 与 2.2 的 Workflow ADK 不重复建立条目。**
 
@@ -115,15 +115,17 @@ Agent Loop 负责迭代决策与工具调用；Graph 定义 Nodes、Edges、Rout
 | **B** | [Connecting ADK Agents to MCP Servers](https://www.youtube.com/watch?v=JnKkdHaatwU) | 7:39 |2025-11-07| AI Agent Crash Course | **Google Cloud Tech** | Annie Wang | MCP Client 连接与 MCPToolset；版本细节需复查 |
 | **B** | [How to build an AI Agent and MCP Server (step-by-step)](https://www.youtube.com/watch?v=wBnnA8aIxUs) | 7:54 |2026-06-18| Modern AI Agents | **Google Cloud Tech** | Smitha Kolan | Agent + MCP 实操；**与前两节 MCP 实操部分重叠，二选一即可** |
 
+较早的 ADK MCP 实操课仍可访问。现行 ADK 继续支持 MCPToolset，旧示例的传输参数与 SDK 导入路径需按目标版本核对，保留 `Needs Review`。 [ADK MCP Tools](https://adk.dev/tools-custom/mcp-tools/) · [MCP 2026-07-28 规范说明](https://blog.modelcontextprotocol.io/posts/2026-07-28/)
+
 ### 2.4 Context Engineering & Memory
 
 | 级别 | 视频 | 时长* |发布日期| 系列 | 发布频道 Publisher | 主讲人 Presenter | 中文核心知识点 |
 |---|---|---:|---|---|---|---|---|
-| **A** | [How to add short-term memory to your AI agent](https://www.youtube.com/watch?v=vfVcDUCucSs) | 6:03 |2026-03-26| AI Agent Crash Course · **已翻译（zh-CN）** | **Google Cloud Tech** | Annie Wang | Session / Event / State、当前会话记忆 |
+| **A** | [How to add short-term memory to your AI agent (Sessions & State Explained)](https://www.youtube.com/watch?v=vfVcDUCucSs) | 6:03 |2026-03-26| AI Agent Crash Course · **已翻译（zh-CN）** | **Google Cloud Tech** | Annie Wang | Session / Event / State、当前会话记忆 |
 | **A** | [How to add persistent memory to your AI agent](https://www.youtube.com/watch?v=HDqzJJhZsxw) | 7:24 |2026-04-08| AI Agent Crash Course · **已翻译（zh-CN）** | **Google Cloud Tech** | Annie Wang | Session Persistence、跨会话恢复；区别于语义记忆 |
 | **A** | [AI agent long-term memory with memory bank](https://www.youtube.com/watch?v=KZPo15M2DbM) | 6:44 |2026-04-16| AI Agent Crash Course · **已翻译（zh-CN）** | **Google Cloud Tech** | Annie Wang | Long-term Memory、Memory Bank、Semantic Recall |
 | **A** | [Context engineering explained: What every AI developer should know](https://www.youtube.com/watch?v=BBPQYtR7oUk) | 10:05 |2026-07-15| Modern AI Agents | **Google Cloud Tech** | Smitha Kolan | Context Selection、Compression、Isolation；Context vs Prompt Engineering |
-| **B** | [AI Agent Memory Architecture: Structured SQL, Semantic Vector Search & Memory Bank](https://www.youtube.com/watch?v=8C4bh59FtsI) | 12:26 |2026-10-28| The Omni App · **已翻译（Mandarin）** | **Google Cloud Tech** | Annie Wang | SQL 精确事实 + Vector 语义检索 + Memory Bank、Async Extraction；Voice 案例，但**架构通用** |
+| **B** | [AI Agent Memory Architecture: Structured SQL, Semantic Vector Search & Memory Bank](https://www.youtube.com/watch?v=8C4bh59FtsI) | 12:27 |2026-10-28| The Omni App · **已翻译（Mandarin）** | **Google Cloud Tech** | Annie Wang | SQL 精确事实 + Vector 语义检索 + Memory Bank、Async Extraction；Voice 案例，但**架构通用** |
 
 ### 2.5 Multi-Agent Systems
 
@@ -132,42 +134,52 @@ Agent Loop 负责迭代决策与工具调用；Graph 定义 Nodes、Edges、Rout
 | 级别 | 视频 | 时长* |发布日期| 系列 | 发布频道 Publisher | 主讲人 Presenter | 中文核心知识点 |
 |---|---|---:|---|---|---|---|---|
 | **A** | [Foundations of multi-agent systems with ADK](https://www.youtube.com/watch?v=pX0_iIfRilU) | 5:17 |2025-10-01| AI Agent Crash Course | **Google Cloud Tech** | Annie Wang | 多 Agent 协作、LLM / Workflow / Custom Agent、Hierarchy |
+| **A · 上下文隔离** | [What Are Subagents? Explained in 4 Minutes](https://www.youtube.com/watch?v=AekKS44xBhI) | 3:48 | 2026-11-25 | Deep Agents | **LangChain** | Jess Weng | 主 Agent 把子任务交给独立上下文中的 Subagent，收回简明结果。讲并行、后台执行和何时应保持单 Agent，补充已有的职责分工概念。 |
+
+本轮新增条目状态为 `Current`。**What Are Subagents? Explained in 4 Minutes** 87/100（27/30、23/25、18/20、11/15、8/10）。分项依次为新手及通用性、准确与时效、清晰度、结构、时长密度。 [Deep Agents Subagents](https://docs.langchain.com/oss/python/deepagents/subagents)
 
 ### 2.6 RAG & Agentic RAG
 
 RAG 独立覆盖 Retrieval Pipeline、Embeddings、Chunking、Hybrid Search、Reranking、Agentic Retrieval、Grounding、Evaluation。**RAG 不等于 Memory**；此前已翻译的 SQL / Vector / Memory Bank 视频仍只放在 Memory Topic，避免跨 Topic 重复。
 
-**字段定义：Publisher / Channel（视频发布方）与 Presenter（实际主讲人）必须分开。** 例如 IBM Technology 是频道，Marina Danilevsky 是其中一节课的主讲人；没有可信资料时标注“待核实”，不猜人名。**本表 10 个唯一视频 ID**：原有 2 节 + 本轮人工选择的 8 节；相同知识点提供“二选一/补充”标识，非全部必学。
+**字段定义：Publisher / Channel（视频发布方）与 Presenter（实际主讲人）必须分开。** 例如 IBM Technology 是频道，Marina Danilevsky 是其中一节课的主讲人；没有可信资料时标注“待核实”，不猜人名。**本表 12 个唯一视频 ID**。此前 10 节包括原有 2 节和人工扩充的 8 节，本轮增加 GraphRAG 选型与运行诊断各 1 节。相同知识点沿用“二选一/补充”标识。
 
 | 优先级 | 视频（YouTube 直达） | 时长 |发布日期| 发布频道 Publisher | 主讲人 Presenter | 核心知识点 / 去重说明 | 元数据状态 |
 |---|---|---:|---|---|---|---|---|
-| **A** | [How to use Retrieval Augmented Generation (RAG)](https://www.youtube.com/watch?v=oVtlp72f9NQ) | 约6分钟（待核） |2024-10-24| **Google Cloud Tech** | 待核实 | 基础 RAG 数据流、Retrieval + Generation；与 IBM RAG 入门二选一；原有条目 | Needs Review |
-| **B · 入门替代** | [What is Retrieval-Augmented Generation (RAG)?](https://www.youtube.com/watch?v=T-D1OfcDW1M) | 6:35 |2023-08-23| **IBM Technology** | Marina Danilevsky | 基础 RAG、检索/增强/生成、Grounded Answers；和 Google 入门视频二选一 | Needs Review |
+| **A** | [How to use Retrieval Augmented Generation (RAG)](https://www.youtube.com/watch?v=oVtlp72f9NQ) | 6:40 |2024-10-24| **Google Cloud Tech** | 待核实 | 基础 RAG 数据流、Retrieval + Generation；与 IBM RAG 入门二选一；原有条目 | Needs Review |
+| **B · 入门替代** | [What is Retrieval-Augmented Generation (RAG)?](https://www.youtube.com/watch?v=T-D1OfcDW1M) | 6:36 |2023-08-23| **IBM Technology** | Marina Danilevsky | 基础 RAG、检索/增强/生成、Grounded Answers；和 Google 入门视频二选一 | Needs Review |
 | **A** | [What is Agentic RAG?](https://www.youtube.com/watch?v=0z9_MhcYvcY) | 5:42 |2024-10-28| **IBM Technology** | 待核实 | Agent 主动决定何时检索；原有条目 | Needs Review |
 | **B · 延伸** | [RAG's Evolution: From Simple Retrieval to Agentic AI](https://www.youtube.com/watch?v=JB2P5Gk23VI) | 8:48 |2026-05-05| **IBM Technology** | Sam Anthony | Keyword → Semantic → Hybrid → Agentic Retrieval；与 Agentic RAG 入门略有重叠，但突出检索演进 | Needs Review |
-| **B · 进阶** | [Every RAG Strategy Explained in 13 Minutes (No Fluff)](https://www.youtube.com/watch?v=tLMViADvSNE) | 12:52 |2025-11-02| **Cole Medin** | Cole Medin | Chunking、Reranking、Multi-Query、Contextual / Hierarchical / Agentic RAG；基础学完再看 | Needs Review |
+| **B · 进阶** | [Every RAG Strategy Explained in 13 Minutes (No Fluff)](https://www.youtube.com/watch?v=tLMViADvSNE) | 12:51 |2025-11-02| **Cole Medin** | Cole Medin | Chunking、Reranking、Multi-Query、Contextual / Hierarchical / Agentic RAG；基础学完再看 | Needs Review |
 | **A · 架构** | [Are Vector Databases Still Needed? RAG, AI Agents & Search](https://www.youtube.com/watch?v=rXFV1ivDe6c) | 10:01 |2026-11-05| **IBM Technology** | Martin Keen | Vector DB vs SQL Index vs Keyword Search vs Long Context：选择与权衡 | Needs Review |
-| **A · 通用概念** | [Skills vs MCP vs RAG vs Memory: What AI Agents Need to Know](https://www.youtube.com/watch?v=X4FVEEegCbk) | 约9:10（待核） |2026-09-03| **IBM Technology** | Martin Keen | Skills/可复用流程、MCP/工具接入、RAG/知识检索、Memory/跨会话记忆边界 | Needs Review |
-| **B · 进阶** | [What Is Chunkless RAG? How Docling & AI Agents Navigate Documents](https://www.youtube.com/watch?v=vRZNJWw78BQ) | 约7:00（待核） |2026-08-09| **IBM Technology** | 待核实 | Document Structure / Tree Navigation、Docling；补充替代传统 Chunking 的方法 | Needs Review |
-| **B · 替代** | [How Do RAG and Agentic AI Enhance LLM Capabilities?](https://www.youtube.com/watch?v=fB2JQXEH_94) | 约10分钟（待核） |2025-12-08| **IBM Technology** | 待核实 | RAG 与 Agentic AI 分工；与 What is Agentic RAG 部分重复，二选一 | Needs Review |
-| **B · 实操** | [RAG Reranking Explained: How To Improve RAG Results](https://www.youtube.com/watch?v=R5MPqm0V6aQ) | 约14分钟（待核） |2025-10-06| **pixegami** | pixegami（频道作者；个人姓名待核） | Reranker、Cohere API、Cross-Encoder、Latency/成本权衡；代码偏多，选学 | Needs Review |
+| **A · 通用概念** | [Skills vs MCP vs RAG vs Memory: What AI Agents Need to Know](https://www.youtube.com/watch?v=X4FVEEegCbk) | 9:11 |2026-09-03| **IBM Technology** | Martin Keen | Skills/可复用流程、MCP/工具接入、RAG/知识检索、Memory/跨会话记忆边界 | Needs Review |
+| **B · 进阶** | [What Is Chunkless RAG? How Docling & AI Agents Navigate Documents](https://www.youtube.com/watch?v=vRZNJWw78BQ) | 7:00 |2026-08-09| **IBM Technology** | 待核实 | Document Structure / Tree Navigation、Docling；补充替代传统 Chunking 的方法 | Needs Review |
+| **B · 替代** | [RAG vs Agentic AI: How LLMs Connect Data for Smarter AI](https://www.youtube.com/watch?v=fB2JQXEH_94) | 10:01 |2025-12-08| **IBM Technology** | 待核实 | RAG 与 Agentic AI 分工；与 What is Agentic RAG 部分重复，二选一 | Needs Review |
+| **B · 实操** | [RAG Reranking Explained: How To Improve RAG Results](https://www.youtube.com/watch?v=R5MPqm0V6aQ) | 14:25 |2025-10-06| **pixegami** | pixegami（频道作者；个人姓名待核） | Reranker、Cohere API、Cross-Encoder、Latency/成本权衡；代码偏多，选学 | Needs Review |
+| **A · GraphRAG** | [Why everyone is talking about graphs in AI (and when to skip them)](https://www.youtube.com/watch?v=2sS9XS-Fw90) | 10:22 | 2026-11-19 | **Google Cloud Tech** | Annie Wang | 4:48 起用客服退款案例说明何时采用关系遍历、何时向量检索够用。前半段的 Workflow Graph 与 §2.2 架构选型及 §2.2A 图工程基础有重叠。 | Current |
+| **A · 生产诊断** | [Why AI Agents Need RAG + Observability](https://www.youtube.com/watch?v=hvnPWgfmvyI) | 9:04 | 2026-11-12 | **IBM Technology** | Matt Aiken | 把 RAG 取回的文档与实时 Logs、Metrics、Traces 结合，说明 Agent 如何用运行证据诊断问题并让运维人员保留决策权。 | Current |
+
+Google Cloud 课程所属系列为 AI Builder Essentials，IBM 课程来自 IBM Technology。**GraphRAG** 91/100（27/30、24/25、18/20、13/15、9/10）。**生产诊断** 88/100（26/30、24/25、18/20、12/15、8/10）。分项依次为新手及通用性、准确与时效、清晰度、结构、时长密度。 [Google BigQuery Graph](https://docs.cloud.google.com/bigquery/docs/graph-overview) · [ADK Graph Workflows](https://adk.dev/graphs/) · [IBM Observability](https://www.ibm.com/think/insights/ai-agent-observability)
 
 **建议学习顺序**：① Google Cloud Tech 或 IBM RAG Fundamentals（二选一）→ ② IBM Agentic RAG → ③ IBM Vector DB 选型 → ④ IBM Skills / MCP / RAG / Memory 区分 → ⑤ Cole Medin 的 RAG Strategies → ⑥ 按需学 Chunkless 与 Reranking 实操。IBM 的 RAG Evolution 与 RAG vs Agentic AI 作为可替代补充课，不必全部观看。
 
 **作者与元数据来源（2026-11-07）**：
 - IBM 官方 [RAG’s Evolution 页面](https://mediacenter.ibm.com/media/RAGs%2BEvolution%3A%2BFrom%2BSimple%2BRetrieval%2Bto%2BAgentic%2BAI/1_jl9mb1q2) 注明 **Sam Anthony**；IBM RAG Fundamentals 的视频讲解者为 **Marina Danilevsky**。
-- [Cole Medin 自维护课程笔记](https://github.com/coleam00/cole-medin-knowledge-base/blob/main/sources/every-rag-strategy-explained-in-13-minutes-no-fluff.md) 给出视频 ID、12:52、课程知识点。
+- [Cole Medin 自维护课程笔记](https://github.com/coleam00/cole-medin-knowledge-base/blob/main/sources/every-rag-strategy-explained-in-13-minutes-no-fluff.md) 给出视频 ID、12:52 和课程知识点。本索引时长按 YouTube 元数据记录为 12:51。
 - [IBM Vector Database 视频索引](https://chooseto.ai/watch/rXFV1ivDe6c) 注明 **Martin Keen**、2026-11-05；[pixegami 课程索引](https://www.classcentral.com/course/youtube-rag-reranking-explained-how-to-improve-rag-results-488821) 给出约 14 分钟与 Python 实操大纲。其余无法确认具体出镜人的条目标“待核实”。
-- 本轮使用官方与第三方交叉证据；**并非每条都已完成 YouTube 官方页面、精确时长与主讲人全面核验**，因此保留 `Needs Review`。无法确认的分钟数只写近似，不能伪称精确。
+- 此前以官方与第三方证据交叉核对。此次已复核 YouTube 时长和可访问性，旧条目按技术和主讲人核验进度保留 `Needs Review`。
 
-**后续补齐**：RAG Retrieval Evaluation（Recall@K / MRR、Groundedness / Faithfulness）、Hybrid Search / BM25、索引时效、访问控制与 Citation Accuracy；未来新增优先 <=20 分钟、概念教学、与现有 10 节不重复。
+**后续补齐**：RAG Retrieval Evaluation（Recall@K / MRR、Groundedness / Faithfulness）、Hybrid Search / BM25、索引时效、访问控制与 Citation Accuracy；新增课程优先选择不超过 20 分钟、以概念教学为主并有独立学习目标的视频。
 
 ### 2.7 Agent Evaluation & Safety
 
 | 级别 | 视频 | 时长* |发布日期| 系列 | 发布频道 Publisher | 主讲人 Presenter | 中文核心知识点 |
 |---|---|---:|---|---|---|---|---|
 | **A** | [The agent evaluation revolution](https://www.youtube.com/watch?v=WZZLtwnZ4w0) | 8:32 |2025-12-03| AI Agent Crash Course | **Google Cloud Tech** | Annie Wang | Agent 全过程/工具/状态评估，不只评价最终回答 |
-| **A** | [How to evaluate agents in practice](https://www.youtube.com/watch?v=vuBvf7ZRKTA) | 10:53–10:54（待核） |2025-12-12| AI Agent Crash Course | **Google Cloud Tech** | Annie Wang | Component / Trajectory / Human Evaluation |
+| **A** | [How to evaluate agents in practice](https://www.youtube.com/watch?v=vuBvf7ZRKTA) | 10:54 |2025-12-12| AI Agent Crash Course | **Google Cloud Tech** | Annie Wang | Component / Trajectory / Human Evaluation |
+| **A · 安全** | [Why AI Agents Need Sandboxes for Security & Access Control](https://www.youtube.com/watch?v=iR4Cy-RURbo) | 6:19 | 2026-11-29 | IBM Technology | **IBM Technology** | Legare Kerrison | Sandbox、默认拒绝、凭据隔离、运行时策略与 Supervisor。适合作为 Prompt Injection 和 Tool Permissions 的防护入门。 |
+
+本轮新增条目状态为 `Current`。**Why AI Agents Need Sandboxes for Security & Access Control** 94/100（29/30、24/25、19/20、13/15、9/10）。分项依次为新手及通用性、准确与时效、清晰度、结构、时长密度。 [IBM Agent Security](https://www.ibm.com/think/tutorials/ai-agent-security)
 
 **后续优先补齐**：Prompt Injection、Tool Permissions、Guardrails、Tracing、Agent Reliability。安全内容不能只看一个 Evaluation 视频就视为完整覆盖。
 
@@ -176,10 +188,13 @@ RAG 独立覆盖 Retrieval Pipeline、Embeddings、Chunking、Hybrid Search、Re
 | 级别 | 视频 | 时长* |发布日期| 系列 | 发布频道 Publisher | 主讲人 Presenter | 中文核心知识点 |
 |---|---|---:|---|---|---|---|---|
 | **B** | [How to deploy an AI agent to Cloud Run (step by step)](https://www.youtube.com/watch?v=bjZ2M7ThOBc) | 13:44 |2026-07-08| Modern AI Agents | **Google Cloud Tech** | Smitha Kolan | Deployment Lifecycle、Cloud Run；偏 Google Cloud 特定实现，基础学完再看 |
+| **A · 生产架构** | [AI Agent Architecture: Where Does Your Agent Actually Run?](https://www.youtube.com/watch?v=_iTbNy5aOR0) | 7:01 | 2026-11-26 | IBM Technology | **IBM Technology** | Legare Kerrison | 把推理、Agent Loop、工具执行和持久状态拆成四类工作负载，说明独立扩缩、凭据隔离和 Checkpoint 恢复的设计理由。 |
+
+本轮新增条目状态为 `Current`。**AI Agent Architecture: Where Does Your Agent Actually Run?** 92/100（28/30、24/25、18/20、13/15、9/10）。分项依次为新手及通用性、准确与时效、清晰度、结构、时长密度。 [IBM Agentic AI 架构指南](https://www.ibm.com/think/architectures/patterns/agentic-ai) · [Google Cloud 架构组件](https://docs.cloud.google.com/architecture/choose-agentic-ai-architecture-components)
 
 **非 RAG 视频主讲人核验说明（2026-11-07）**：Google Cloud Tech 的 [AI Agent Crash Course](https://www.youtube.com/playlist?list=PLIivdWyY5sqLNeW9MPxldbbevMEJGMWBG) 多集视频说明注明 Annie Wang；[Modern AI Agents](https://www.youtube.com/watch?v=Zqno_vux6d8) 系列由 Smitha Kolan 主讲。[Graph Engineering 101](https://www.youtube.com/watch?v=IrW0_f-w4kA) 标注 Tilde Thurium 和 Annie Wang；[The Omni App Memory Architecture](https://www.youtube.com/watch?v=8C4bh59FtsI) 标注 Annie Wang。**Graph Engineering with ADK** 的个人主讲人未能充分独立核实，保留“待核实”。以上 Publisher / Presenter 为独立字段，**不代表其他元数据已通过全量复核**，故仍维持 `Needs Review`。
 
-\* 时长是候选索引记录；部分来源存在 ±1 秒差异，**最终以视频页复核为准**。发布日期已完成本轮核对，技术准确性仍须按课程类别定期复核。
+\* 时长以 YouTube 官方元数据为准，播放器显示可能相差 1 秒。技术时效仍按第 1 节的课程类别定期复核。
 
 ## 2A. HeyGen 中文翻译状态（永久去重记录）
 
@@ -249,6 +264,7 @@ RAG 独立覆盖 Retrieval Pipeline、Embeddings、Chunking、Hybrid Search、Re
 ## 4. 视频来源与系列入口
 
 - [Google Cloud Tech：AI Agent Crash Course 播放列表](https://www.youtube.com/playlist?list=PLIivdWyY5sqLNeW9MPxldbbevMEJGMWBG)
+- [LangChain 官方 YouTube 频道](https://www.youtube.com/@LangChain)
 - Modern AI Agents: From Theory to Production：六节直达链接见各 Topic；未核实唯一官方 Playlist ID，不猜测。
 - The Omni App：仅纳入通用 [Memory Architecture](https://www.youtube.com/watch?v=8C4bh59FtsI)；其他 Voice / Vision 专项暂缓。
 - 技术核验：[Google ADK 官方文档](https://google.github.io/adk-docs/) · [Google Cloud Agent Architecture 官方文档](https://docs.cloud.google.com/architecture/choose-agentic-ai-architecture-components)
@@ -263,14 +279,13 @@ RAG 独立覆盖 Retrieval Pipeline、Embeddings、Chunking、Hybrid Search、Re
 - **所涉框架和版本**（若有）、**状态**（Current / Evergreen / Needs Review / Outdated / Unavailable）、过时风险/审核依据（非日期列）。
 - 无法证实的字段留空或标“待核”，不要猜测。
 
-## 6. 每月双索引更新流程（先大学、再 YouTube）
+## 6. 每月 YouTube 短课索引更新流程
 
-1. 读取 GitHub main 最新 `AGENTS.md`、`docs/university-ai-agent-courses.md`、`docs/youtube-ai-agent-courses.md` 及 SHA；遵守大学课程与 YouTube 短视频各自的严格边界。
-2. **A 大学课程**：核实大学、正式课程身份 / 学期 / 官方课件链接，按课程+学期+URL 去重，仅在有真实新信息时合并原路径。
-3. **B YouTube**：首先重新阅读**本文件第 1 节最新标准**；优先检索上次扫描以来的新片，仅纳入 General AI Agent 概念且 **≤20:00** 的短视频，**不设 20–30 分钟例外**；专项 Voice / Vision 默认不收。
-4. 对每条候选核验视频 ID、**Publisher / Channel 与 Presenter（分别记录，未知主讲人标待核实）**、YouTube 原始发布日期（唯一日期列）、时长、可访问性、实际内容；**全索引按 Video ID + 语义内容双层去重**。对同质视频只保留最有教学价值的主推荐，其他写替代或不添加；优先最多 5 条高质量新课。
-5. 既有视频每月检查可用性 / 技术时效，按第 1.6 节的发布日期与阈值分级审核；不为每个视频添加内容更新/最后技术审核日期。确认过时内容注明原因并移至归档而非直接删除，暂无法核实则保留 `Needs Review`，不得把旧视频充作当月新增。维护按 Topic 的学习顺序与课程重叠备注。
-6. 有实质变更时重新读取最新 SHA、合并并只提交原路径；无更新则报告“无新增”。写入成功返回**实际 Commit URL**；失败如实说明。每月中文报告包括大学与 YouTube 的新增、更正、核验/过时状况、去重决策及 GitHub Commit 链接。
+1. 通过 GitHub Connector 完整读取 `main` 上最新的 `AGENTS.md`、本索引及各自 blob SHA，重新阅读第 1 节选课标准。
+2. 优先检索上次扫描后发布的 **≤20:00** General-purpose Agent Engineering 概念短课。每次检查 Google Cloud Tech 和 LangChain 官方频道，并留意 IBM Technology 及其他优质教育者。
+3. 对每条候选核验视频 ID、**Publisher / Channel 与 Presenter（分别记录，未知主讲人标待核实）**、YouTube 原始发布日期（唯一日期列）、时长、可访问性、实际内容；**全索引按 Video ID + 语义内容双层去重**。对同质视频只保留最有教学价值的主推荐，其他写替代或不添加；优先最多 5 条高质量新课。
+4. 既有视频每月检查可用性 / 技术时效，按第 1.6 节的发布日期与阈值分级审核；不为每个视频添加内容更新/最后技术审核日期。确认过时内容注明原因并移至归档而非直接删除，暂无法核实则保留 `Needs Review`，不得把旧视频充作当月新增。维护按 Topic 的学习顺序与课程重叠备注。
+5. 有实质变更时重读最新 SHA，合并并提交本索引原路径。冲突后重新读取并合并。中文报告列出新增、过时、归档、替代数量和实际 Commit 链接，未成功写入时说明原因。
 
 ## 7. 过时与失效视频归档
 
