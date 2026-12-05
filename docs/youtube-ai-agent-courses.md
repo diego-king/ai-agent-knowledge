@@ -2,7 +2,7 @@
 
 > **范围**：面向有软件工程基础、但刚开始系统学习 AI Agent 的学习者；优先 **General-purpose AI Agent Engineering** 的短视频，而非 Voice / Vision / Multimodal 专项。与仅收录大学课程的 `docs/university-ai-agent-courses.md` 严格分离。
 >
-> **更新日期**：2026-11-08 · **版本**：v1.16 · **状态**：新选课标准已生效，原有课程与新增的 8 节 RAG 视频按 Topic 收录，所有 31 节候选课程均含 Publisher / Presenter 与 YouTube 原视频发布日期；尚未逐条完成官方元数据复核的候选统一标记 `Needs Review`，不冒充 `Current`。
+> **更新日期** 2026-12-04 · **版本** v1.17 · **状态** 新增 1 节架构选型短课，共 32 节。新增条目已完成核验，原有 31 节保留 `Needs Review` 状态。
 >
 > **唯一维护路径**：`diego-king/ai-agent-knowledge` / `main` / `docs/youtube-ai-agent-courses.md`。每次提交前读取最新全文与 blob SHA，原路径合并，不创建副本。
 
@@ -68,13 +68,13 @@
 - 证实技术错误、API 已不兼容、视频失效或有显著更好的重复替代课程时，将条目从当前 Topic 主推荐移到归档，记录 YouTube ID、**原始发布日期**、具体过时原因、替代课程（可用时），并永久保留 HeyGen 已翻译 ID 去重记录。
 - 每月报告新增、过时、归档和替代数量；对内容是否准确的判断可以写在维护报告或状态说明，但**不新增任何视频日期列**。
 
-## 2. 按 Topic 的 31 节候选索引（2026-11-07）
+## 2. 按 Topic 的 32 节短课索引
 
-**原始 21 节的历史统计**：AI Agent Crash Course 11、Modern AI Agents 6、The Agent Factory 3、The Omni App 1；其中 18 节 ≤20 分钟，3 节 >20 分钟。**这 3 节超时视频已从当前 Markdown 视频列表及推荐引用移除**。此前另新增 **4 节候选（RAG 2 + Graph 2）**；本次手动扩充 **8 节 RAG 候选**，按 ≤20 分钟硬标准去除 3 节超时视频后，加上 1 节新核对的 Loop Engineering 短课后，共 **31 节**，其中 RAG 主题共 10 节；精确时长未确认时保持待核，不计入原始 21 节统计。本次专题人工补录不改变每月例行更新优先最多 5 节的规则。**现有 31 节按所记载时长均 ≤20:00；近似时长仍需官方核验，若实测超时即移除。**全部为候选，**统一元数据状态：`Needs Review`（最后候选整理：2026-11-07）**；部分视频链接和时长已交叉核对，但并非全部完成 YouTube 官方页面/发布日期核验，不应错误展示为正式“已验证”。
+**原始 21 节的历史统计**：AI Agent Crash Course 11、Modern AI Agents 6、The Agent Factory 3、The Omni App 1；其中 18 节 ≤20 分钟，3 节 >20 分钟。**这 3 节超时视频已从当前 Markdown 视频列表及推荐引用移除**。此前另新增 **4 节候选（RAG 2 + Graph 2）**；此前手动扩充 **8 节 RAG 候选**，按 ≤20 分钟硬标准去除 3 节超时视频后，加上 1 节新核对的 Loop Engineering 短课后，共 **31 节**，其中 RAG 主题共 10 节；精确时长未确认时保持待核，不计入原始 21 节统计。本次专题人工补录不改变每月例行更新优先最多 5 节的规则。**此前 31 节按所记载时长均 ≤20:00。** 近似时长仍需官方核验，若实测超时即移除。该批仍为候选，**元数据状态为 `Needs Review`（最后候选整理 2026-11-07）**；部分视频链接和时长已交叉核对，但并非全部完成 YouTube 官方页面/发布日期核验，不应错误展示为正式“已验证”。
 
-**发布日期说明**：仅记录各视频的 YouTube 原始发布日期。已根据 YouTube 搜索中的视频资料和按原视频 ID 的交叉核对整理原 30 个保留视频日期；新增 Loop 工程视频的 YouTube 日期另记于视频条目；此更新仅代表发布日期核验，不代表已对 33 节视频的技术内容完成全面审核。
+**发布日期说明**：仅记录各视频的 YouTube 原始发布日期。已根据 YouTube 搜索中的视频资料和按原视频 ID 的交叉核对整理原 30 个保留视频日期；新增 Loop 工程视频的 YouTube 日期另记于视频条目；此更新仅代表发布日期核验，不代表已对该批候选的技术内容完成全面审核。
 
-以下 **A / B** 为学习优先级初筛；具体分项评分待核验后补写。YouTube 链接为**单视频直达链接**，不以搜索结果 URL 冒充已确定的视频 ID。
+**A / B** 表示学习优先级。已核验条目的分项评分见各条目的说明。YouTube 链接为**单视频直达链接**，不以搜索结果 URL 冒充已确定的视频 ID。
 
 ### 2.1 AI Agent Fundamentals
 
@@ -88,9 +88,14 @@
 
 | 级别 | 视频 | 时长* |发布日期| 系列 | 发布频道 Publisher | 主讲人 Presenter | 中文核心知识点 |
 |---|---|---:|---|---|---|---|---|
+| **A** | [3 ways to design your agentic system](https://www.youtube.com/watch?v=czosBPhFnDI) | 9:05 |2026-11-05| AI Builder Essentials | **Google Cloud Tech** | Annie Wang | 用同一客服案例比较 Single Agent、Agent Team 和 Graph Workflow 的选型条件，说明如何在流程中组合 Agent 与确定性代码。适合用作架构入门第一节。 |
 | **A** | [Workflow agents and communication in ADK](https://www.youtube.com/watch?v=WfJcCeLZD2I) | 4:53 |2025-10-08| AI Agent Crash Course | **Google Cloud Tech** | Annie Wang | Sequential / Parallel / Loop、Shared Session State、Delegation、Agent-as-Tool |
 
+**架构选型课**为 `Current`，综合评分 **90/100**（新手与通用性 28/30、准确与时效 23/25、清晰度 18/20、结构 12/15、时长与信息密度 9/10）。与 §2.1 的 AI agent design patterns、§2.2A 的 Graph Engineering 101 有部分重叠，本节集中说明何时选用哪种架构，以及怎样组合分工和流程控制。技术内容已对照现行官方文档。 [Google Cloud 架构选型指南](https://docs.cloud.google.com/architecture/choose-design-pattern-agentic-ai-system) · [ADK Workflows](https://adk.dev/workflows/)
+
 ### 2.2A Loop & Graph Engineering（Architecture 子主题）
+
+判断何时采用 Graph Workflow，先看 [§2.2 的架构选型课](#22-agent-architecture)。
 
 Agent Loop 负责迭代决策与工具调用；Graph 定义 Nodes、Edges、Router、Fan-out / Join 等显式流程。**以下为新增候选，原有 2.1 的 Loop Patterns 与 2.2 的 Workflow ADK 不重复建立条目。**
 
@@ -121,6 +126,8 @@ Agent Loop 负责迭代决策与工具调用；Graph 定义 Nodes、Edges、Rout
 | **B** | [AI Agent Memory Architecture: Structured SQL, Semantic Vector Search & Memory Bank](https://www.youtube.com/watch?v=8C4bh59FtsI) | 12:26 |2026-10-28| The Omni App · **已翻译（Mandarin）** | **Google Cloud Tech** | Annie Wang | SQL 精确事实 + Vector 语义检索 + Memory Bank、Async Extraction；Voice 案例，但**架构通用** |
 
 ### 2.5 Multi-Agent Systems
+
+比较什么时候拆成 Agent Team，先看 [§2.2 的架构选型课](#22-agent-architecture)。
 
 | 级别 | 视频 | 时长* |发布日期| 系列 | 发布频道 Publisher | 主讲人 Presenter | 中文核心知识点 |
 |---|---|---:|---|---|---|---|---|
