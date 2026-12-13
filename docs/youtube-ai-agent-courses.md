@@ -2,7 +2,7 @@
 
 > **范围**：面向有软件工程基础、但刚开始系统学习 AI Agent 的学习者；优先 **General-purpose AI Agent Engineering** 的短视频，而非 Voice / Vision / Multimodal 专项。与仅收录大学课程的 `docs/university-ai-agent-courses.md` 严格分离。
 >
-> **更新日期** 2026-12-05 · **版本** v1.18 · **状态** 本轮新增 5 节、校正 9 节旧课的时长和 2 个旧标题，共 37 节。原有 32 节均可访问，技术状态按各条目的核验记录维护。
+> **更新日期** 2026-12-12 · **版本** v1.19 · **状态** 本次在 §2.2A 新增 1 节 Loop Engineering 短课，共 38 节。原有 37 节均可访问，技术状态沿用各条目的核验记录。
 >
 > **唯一维护路径**：`diego-king/ai-agent-knowledge` / `main` / `docs/youtube-ai-agent-courses.md`。每次提交前读取最新全文与 blob SHA，原路径合并，不创建副本。
 
@@ -68,7 +68,7 @@
 - 证实技术错误、API 已不兼容、视频失效或有显著更好的重复替代课程时，将条目从当前 Topic 主推荐移到归档，记录 YouTube ID、**原始发布日期**、具体过时原因、替代课程（可用时），并永久保留 HeyGen 已翻译 ID 去重记录。
 - 每月报告新增、过时、归档和替代数量；对内容是否准确的判断可以写在维护报告或状态说明，但**不新增任何视频日期列**。
 
-## 2. 按 Topic 的 37 节短课索引
+## 2. 按 Topic 的 38 节短课索引
 
 **原始 21 节的历史统计**：AI Agent Crash Course 11、Modern AI Agents 6、The Agent Factory 3、The Omni App 1；其中 18 节 ≤20 分钟，3 节 >20 分钟。**这 3 节超时视频已从当前 Markdown 视频列表及推荐引用移除**。此前另新增 **4 节候选（RAG 2 + Graph 2）**；此前手动扩充 **8 节 RAG 候选**，按 ≤20 分钟硬标准去除 3 节超时视频后，加上 1 节新核对的 Loop Engineering 短课后，共 **31 节**，其中 RAG 主题共 10 节；精确时长未确认时保持待核，不计入原始 21 节统计。本次专题人工补录不改变每月例行更新优先最多 5 节的规则。**此前 31 节按所记载时长均 ≤20:00。** 近似时长仍需官方核验，若实测超时即移除。该批仍为候选，**元数据状态为 `Needs Review`（最后候选整理 2026-11-07）**；部分视频链接和时长已交叉核对，但并非全部完成 YouTube 官方页面/发布日期核验，不应错误展示为正式“已验证”。
 
@@ -97,10 +97,13 @@
 
 判断何时采用 Graph Workflow，先看 [§2.2 的架构选型课](#22-agent-architecture)。 想比较执行流程图与用于检索的 Knowledge Graph，可接着看 [§2.6 的 GraphRAG 选型课](#26-rag--agentic-rag)。
 
-Agent Loop 负责迭代决策与工具调用；Graph 定义 Nodes、Edges、Router、Fan-out / Join 等显式流程。**以下为新增候选，原有 2.1 的 Loop Patterns 与 2.2 的 Workflow ADK 不重复建立条目。**
+Agent Loop 负责迭代决策与工具调用；Graph 定义 Nodes、Edges、Router、Fan-out / Join 等显式流程。相关基础见 §2.1 的 Loop Patterns 和 §2.2 的 Workflow ADK。
+
+**Loop 设计课**综合评分 **93/100**（新手与通用性 27/30、准确与时效 24/25、清晰度 19/20、结构 13/15、时长与信息密度 10/10）。建议先看这节课，1:31 起介绍 Agent Harness 的四层设计。再看下方的故障排查课，学习识别无限循环、成本失控和自评偏差。技术依据见 [Google Cloud 的 Agent Harness 教程](https://codelabs.developers.google.com/agent-harness-developer-plugin)。
 
 | 级别 | 视频 | 时长 |发布日期| 来源 | 发布频道 Publisher | 主讲人 Presenter | 中文核心知识点 | 元数据状态 |
 |---|---|---:|---|---|---|---|---|---|
+| **A · Loop 设计** | [What is loop engineering? A Google engineer explains](https://www.youtube.com/watch?v=RsltNNz4Fzk) | **6:51** | 2026-12-10 | Google Cloud Show | **Google Cloud Tech** | Logan Hennessy | 用 Coding Agent 说明如何设计可靠的 Agent Loop。四层分别负责管理上下文、用确定性规则检查结果、独立审查任务是否完成，以及用基准测试和执行轨迹评估改动。 | Current |
 | **A** | [4 ways loop engineering fails (and how to fix them)](https://www.youtube.com/watch?v=ruNekO9De8E) | **4:38** |2026-08-25| Google Cloud Tech | **Google Cloud Tech** | Tilde Thurium、Annie Wang | Loop 失败模式、无限循环、Token/Cost 消耗、自我评估偏差、终止条件；偏概念和可靠性 | Needs Review |
 | **A** | [Graph Engineering 101](https://www.youtube.com/watch?v=IrW0_f-w4kA) | **5:56** |2026-09-03| Google Cloud Tech | **Google Cloud Tech** | Tilde Thurium、Annie Wang | Graph vs Loop、Fan-out、Join、Router | Needs Review |
 | **B** | [Graph Engineering with ADK](https://www.youtube.com/watch?v=Mzr7byMFy_4) | **6:10** |2026-09-10| Google Cloud Tech | **Google Cloud Tech** | 待核实 | Node、Parallel、Join、Deterministic / LLM Router | Needs Review |
