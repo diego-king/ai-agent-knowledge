@@ -2,7 +2,7 @@
 
 > **范围**：面向有软件工程基础、但刚开始系统学习 AI Agent 的学习者；优先 **General-purpose AI Agent Engineering** 的短视频，而非 Voice / Vision / Multimodal 专项。与仅收录大学课程的 `docs/university-ai-agent-courses.md` 严格分离。
 >
-> **更新日期** 2026-12-15 · **版本** v1.20 · **状态** Topic 重组为 14 个分类，保留全部 38 节（新增 0、删除 0）。技术状态沿用原条目，本次未重新核验。v1.19（2026-12-12）曾新增 1 节 Loop Engineering 短课。
+> **更新日期** 2026-12-17 · **版本** v1.21 · **状态** 强化通用性、长期价值与原理优先的选课准则；保留原有 14 个 Topic、38 节（新增 0、删除 0），未重新核验或评分。v1.20（2026-12-15）重组 Topic；v1.19（2026-12-12）新增 1 节 Loop Engineering 短课。
 >
 > **唯一维护路径**：`diego-king/ai-agent-knowledge` / `main` / `docs/youtube-ai-agent-courses.md`。每次提交前读取最新全文与 blob SHA，原路径合并，不创建副本。
 
@@ -13,7 +13,9 @@
 - **学习路径**：Beginner → General AI Agent Engineer → Production-ready Agent Systems。已有编程背景，但 AI Agent 知识从基础开始；按知识依赖推荐，不要求每个 Playlist 全看。
 - **核心必修**：RAG 基础 / Retrieval / Agentic RAG、Agent Fundamentals、LLM / Agent / Workflow 区别、ReAct / Agent Loop、Tool / Function Calling、MCP、Context Engineering、Session / State / Memory、Design Patterns、Multi-Agent、Agent Evaluation / Reliability / Safety。
 - **逐步补充**：RAG Chunking / Reranking / Evaluation、Router / Worker、Event-driven / Long-running Agent、Persistence / Retry、Human-in-the-loop、Tracing / Observability、Production Engineering。
-- **通用性优先**：先学可迁移到 LangGraph、Google ADK、OpenAI Agents SDK 的概念，再选学具体 Framework / Cloud API 实操；避免被单一厂商技术栈绑住。
+- **最高优先级：通用性（Vendor-neutral）、长期价值（Evergreen）、原理与概念（Principles-first）**。以跨模型、跨框架、跨云平台可复用的 AI Agent Engineering 知识为主，不以学习某家公司的产品为目标。筛选时问：换成其他框架/模型/云平台后是否仍能应用？未来 2–3 年技术栈升级后核心知识是否仍有价值（判断目标而非时效保证）？是否解释 What、Why、How it works、When to use、Trade-offs 和 Failure Modes，而非只教操作步骤？
+- **新增准入条件**：必须以通用原理、架构、设计模式、概念对比或工程权衡为主体。厂商官方频道（Google、AWS、Microsoft、OpenAI、Anthropic、IBM、LangChain 等）仍是合格来源，但频道权威不等于内容通用。允许用具体产品/SDK作为辅助例子，前提是脱离该产品仍可独立理解并迁移；若主要讲特定平台、专有产品功能、API/SDK 调用、控制台配置、版本更新或部署跟练，则不新增，B 级也不例外。
+- **优先顺序**：跨平台概念课 > 原理为主、厂商实现为辅的课程 > 不收录平台实操为主的教程。主题相同优先更通用、更耐久、更深入解释原理的课程，而不是更新或更知名的视频。不得为了每月数量降低准入条件。
 - **暂缓专项**：Voice AI、Vision AI、Gemini Live、音视频流处理、实时多模态、单一产品使用演示、营销宣传及纯 Coding Demo。只有具备明确跨场景价值（例如通用 SQL / Vector / Memory Bank 架构）的专项视频才可作为 **B 补充** 收录，不进入通用新手主线。
 
 ### 1.2 时长与教学形式
@@ -30,25 +32,27 @@
 
 | 评分维度 | 权重 | 判断原则 |
 |---|---:|---|
-| 新手适用性与通用 Agent 相关性 | **30** | 基础性、可迁移性；专项 Voice / Vision 降低权重 |
-| 技术准确性与时效 | **25** | 原理正确；MCP、SDK、云服务需核对最新官方文档 |
-| 讲解清晰度 | **20** | 定义、图解、示例、设计权衡 |
+| 新手适用性与通用 Agent 相关性 | **30** | 基础性、跨框架/模型/云平台可迁移性；平台依赖强者不通过新增准入 |
+| 技术准确性与时效 | **25** | 原理正确、长期有效、低版本依赖；协议与辅助实现仍核对官方文档；不因发布时间新而加分 |
+| 讲解清晰度 | **20** | 清晰解释 What / Why / How / When、架构、设计权衡与失败模式；不奖励操作演示 |
 | 课程结构与系统性 | **15** | 知识衔接、独立完整、不重复 |
 | 时长与信息密度 | **10** | 只收录 ≤20:00；优先 5–15 分钟 |
 | **合计** | **100** | **A ≥85（主线优先）**；**B 75–84（补充）**；**C <75（暂缓/排除）** |
+
+先执行 §1.1 的准入条件，再评分；不符合条件的候选不得凭高分收录。A 级主线须以通用原理为主；B 级补充仍须具备独立、长期、可迁移的概念价值。原有条目与翻译历史先保留，后续例行复核逐步识别平台依赖、寻找更通用替代；未复核不得直接改分或归档。
 
 评分是编辑判断，非 YouTube 官方评分。初筛 A/B 是依据主题的**推荐级别**，不是未经复核的视频真实性评分；只有核验完毕才能给出完整分项数值。
 
 ### 1.4 双层去重（每次更新必做）
 
 1. **硬去重：Video ID**。规范化 youtu.be / watch / share / 参数链接，提取 11 字符 YouTube Video ID；全文扫描主 Topic、交叉引用、历史条目和归档。同一个 ID 仅有一个正式主条目。
-2. **语义去重：同一知识点**。比较新课程与已有条目的学习目标、关键概念、教学深度和目标人群，而不只比较标题。若是换标题重讲同一主题，优先保留更短、清晰、较新、准确的课程；另一条如有独立价值才列为 B 级替代课程，并注明“内容重叠 / 二选一”。
+2. **语义去重：同一知识点**。比较新课程与已有条目的学习目标、关键概念、教学深度和目标人群，而不只比较标题。若是换标题重讲同一主题，优先保留更通用、长期有效、原理讲解清晰且准确的课程；其后比较时长，发布时间新旧仅用于技术时效核验；另一条如有独立价值才列为 B 级替代课程，并注明“内容重叠 / 二选一”。
 3. **跨 Topic / Playlist**：同一视频只挂一个主 Topic；其他地方用内部链接或简单引用，不重复建立条目。任何播放列表都不能绕过去重。
 4. **每月添加节制**：优先新增最多 **5 节真正高价值、非重复** 精品短课；没有符合条件的新课就写“本月无新增”，不得为了数量凑课程或重收旧课。
 
 ### 1.5 视频元信息和维护
 
-每个条目至少保存英文标题、完整直达 URL、时长、**YouTube 原视频发布日期**、**发布频道 / Publisher**、**实际主讲人 / Presenter（未核实则标“待核实”）**、系列、中文知识点、推荐级别、主 Topic、时效状态、核验日期。发布日期、细分评分、实际播放时长如果无法核准，必须标明待核实，**不得填猜测**。
+每个条目至少保存英文标题、完整直达 URL、时长、**YouTube 原视频发布日期**、**发布频道 / Publisher**、**实际主讲人 / Presenter（未核实则标“待核实”）**、系列、中文知识点、推荐级别、主 Topic、时效状态。发布日期、细分评分、实际播放时长如果无法核准，必须标明待核实，**不得填猜测**。
 
 | 内容类型 | 深度复核建议 | 主要风险 |
 |---|---|---|
@@ -96,7 +100,7 @@
 | 生产与进阶 | [2.9 Self-Improving Agents / RSI｜自我改进智能体](#topic-rsi) | 0（待补齐） |
 | **合计** | **14 个 Topic** | **38** |
 
-每个视频保留一个主 Topic；其他 Topic 通过链接交叉引用。此次仅调整分类和导航，不代表重新核验课程内容或元数据。
+每个视频保留一个主 Topic；其他 Topic 通过链接交叉引用。本次仅更新选课规则，原有课程分类、推荐级别和元数据未重新核验。
 
 <a id="21-ai-agent-fundamentals"></a>
 <a id="topic-fundamentals"></a>
@@ -272,7 +276,7 @@ Google Cloud 课程所属系列为 AI Builder Essentials，IBM 课程来自 IBM 
 <a id="topic-production"></a>
 ### 2.8 Production Reliability, Runtime & Deployment｜生产可靠性与部署
 
-先学框架无关的 Runtime、Checkpoint、Retry、故障诊断和部署边界，具体云端框架实操作为 B 级补充。
+先学框架无关的 Runtime、Checkpoint、Retry、故障诊断和部署边界。旧有云端实操课暂保留待复核；未来新增不收以特定平台部署为主的课程。
 
 | 级别 | 视频 | 时长* |发布日期| 系列 | 发布频道 Publisher | 主讲人 Presenter | 中文核心知识点 |
 |---|---|---:|---|---|---|---|---|
@@ -378,14 +382,14 @@ Google Cloud 课程所属系列为 AI Builder Essentials，IBM 课程来自 IBM 
 - **英文标题 / 直达 URL（11 字符 Video ID）**、**发布频道 / Publisher**、**主讲人 / Presenter（未核实标待核）**、**所属系列**、**YouTube 发布日期（唯一日期列）**、**准确时长**。
 - **主 Topic**、**中文重点 / 适合阶段**、**A/B/C 推荐级别**、**与已有课的重叠或互补关系**。
 - **综合评分及五个分项**（相关性 /30、准确性 /25、清晰度 /20、结构 /15、时长密度 /10）。
-- **所涉框架和版本**（若有）、**状态**（Current / Evergreen / Needs Review / Outdated / Unavailable）、过时风险/审核依据（非日期列）。
+- **通用原理 / 长期学习价值 / 跨平台迁移理由**、**所涉框架和版本**（仅作辅助示例时记录）、**状态**（Current / Evergreen / Needs Review / Outdated / Unavailable）、过时风险/审核依据（非日期列）。
 - 无法证实的字段留空或标“待核”，不要猜测。
 
 ## 6. 每月 YouTube 短课索引更新流程
 
 1. 通过 GitHub Connector 完整读取 `main` 上最新的 `AGENTS.md`、本索引及各自 blob SHA，重新阅读第 1 节选课标准。
-2. 优先检索上次扫描后发布的 **≤20:00** General-purpose Agent Engineering 概念短课。每次检查 Google Cloud Tech 和 LangChain 官方频道，并留意 IBM Technology 及其他优质教育者。
-3. 对每条候选核验视频 ID、**Publisher / Channel 与 Presenter（分别记录，未知主讲人标待核实）**、YouTube 原始发布日期（唯一日期列）、时长、可访问性、实际内容；**全索引按 Video ID + 语义内容双层去重**。对同质视频只保留最有教学价值的主推荐，其他写替代或不添加；优先最多 5 条高质量新课。
+2. 检索 **≤20:00** General-purpose Agent Engineering 概念短课，先按 §1.1 的通用性、长期价值和原理优先准入，再评分。检查上次扫描后发布的视频，也主动补查尚未收录的经典概念课，不限于最近发布；历史视频须按真实发布日期记录，不冒充新发布。每次检查 Google Cloud Tech 和 LangChain 官方频道，并留意 IBM Technology、其他厂商官方频道及优质教育者；按内容而非厂商筛选。
+3. 对每条候选先确认可迁移知识点、长期价值和平台依赖程度，排除以特定平台为主的教程，再核验视频 ID、**Publisher / Channel 与 Presenter（分别记录，未知主讲人标待核实）**、YouTube 原始发布日期（唯一日期列）、时长、可访问性、实际内容；**全索引按 Video ID + 语义内容双层去重**。对同质视频只保留最有教学价值的主推荐，其他写替代或不添加；优先最多 5 条高质量新课。
 4. 既有视频每月检查可用性 / 技术时效，按第 1.6 节的发布日期与阈值分级审核；不为每个视频添加内容更新/最后技术审核日期。确认过时内容注明原因并移至归档而非直接删除，暂无法核实则保留 `Needs Review`，不得把旧视频充作当月新增。维护按 Topic 的学习顺序与课程重叠备注。
 5. 有实质变更时重读最新 SHA，合并并提交本索引原路径。冲突后重新读取并合并。中文报告列出新增、过时、归档、替代数量和实际 Commit 链接，未成功写入时说明原因。
 
