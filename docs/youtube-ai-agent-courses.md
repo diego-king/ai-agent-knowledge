@@ -352,6 +352,15 @@ Google Cloud 课程所属系列为 AI Builder Essentials，IBM 课程来自 IBM 
 | [WZZLtwnZ4w0](https://www.youtube.com/watch?v=WZZLtwnZ4w0) · The agent evaluation revolution | **Translated** | zh-CN | `a410a62f0e961f5b7f598f8b03b5a1b7-zh_zh-CN` | [中文 MP4](https://resource2.heygen.ai/video_translate/a410a62f0e961f5b7f598f8b03b5a1b7-zh_zh-CN/original.mp4) |
 | [vuBvf7ZRKTA](https://www.youtube.com/watch?v=vuBvf7ZRKTA) · How to evaluate agents in practice | **Translated** | zh-CN | `b0c94b5f8f250151ceb88f14b50f0575-zh_zh-CN` | [中文 MP4](https://resource2.heygen.ai/video_translate/b0c94b5f8f250151ceb88f14b50f0575-zh_zh-CN/original.mp4) |
 
+**用户确认已翻译的课程**
+
+以下记录仅用于翻译去重，未计入推荐清单。翻译平台、任务 ID 和成品链接均未核实，后续仍按 YouTube Video ID 跳过这两节课。
+
+| YouTube Video ID / 原视频 | 发布频道 | 翻译状态 | 后续处理 |
+|---|---|---|---|
+| [2C_CefSQEAQ](https://www.youtube.com/watch?v=2C_CefSQEAQ) · AI harness crash course | Google Cloud Tech | 已翻译（用户确认） | 跳过重复翻译 |
+| [Zamh36RWKz8](https://www.youtube.com/watch?v=Zamh36RWKz8) · Control Your Agent With Hooks | AWS Developers | 已翻译（用户确认） | 跳过重复翻译 |
+
 **未来操作规范**：新视频默认 `Not Translated`；提交后记录 `Submitted/Running` 和 HeyGen ID；确认成功后改为 `Translated` 并保存结果 URL；失败标记 `Failed`。每次更新先读取 main 最新文件，并检查 HeyGen 账号历史作品（包括非本次对话创建的任务），按 YouTube ID 合并原路径，不复制条目。结果 URL 可能随 HeyGen 保留策略失效，翻译状态和任务 ID 仍须保留以防重复扣费。
 
 ## 3. 第一轮学习路线（精选 11 节，约 89 分钟）
