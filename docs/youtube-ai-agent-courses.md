@@ -354,12 +354,14 @@ Google Cloud 课程所属系列为 AI Builder Essentials，IBM 课程来自 IBM 
 
 **用户确认已翻译的课程**
 
-以下记录仅用于翻译去重，未计入推荐清单。翻译平台、任务 ID 和成品链接均未核实，后续仍按 YouTube Video ID 跳过这两节课。
+以下记录仅用于翻译去重，未计入推荐清单。翻译平台、任务 ID 和成品链接均未核实，后续仍按 YouTube Video ID 跳过下表中已翻译的课程。
 
 | YouTube Video ID / 原视频 | 发布频道 | 翻译状态 | 后续处理 |
 |---|---|---|---|
 | [2C_CefSQEAQ](https://www.youtube.com/watch?v=2C_CefSQEAQ) · AI harness crash course | Google Cloud Tech | 已翻译（用户确认） | 跳过重复翻译 |
 | [Zamh36RWKz8](https://www.youtube.com/watch?v=Zamh36RWKz8) · Control Your Agent With Hooks | AWS Developers | 已翻译（用户确认） | 跳过重复翻译 |
+| [Fbr_Solax1w](https://www.youtube.com/watch?v=Fbr_Solax1w) · Introduction to Agent2Agent (A2A) Protocol | Google Cloud Tech | 已翻译（用户确认） | 跳过重复翻译 |
+| [_2uQUmZHmCA](https://www.youtube.com/watch?v=_2uQUmZHmCA) · How AI agent skills actually work (in 5 minutes) | Google Cloud Tech | 已翻译（用户确认） | 跳过重复翻译 |
 
 **未来操作规范**：新视频默认 `Not Translated`；提交后记录 `Submitted/Running` 和 HeyGen ID；确认成功后改为 `Translated` 并保存结果 URL；失败标记 `Failed`。每次更新先读取 main 最新文件，并检查 HeyGen 账号历史作品（包括非本次对话创建的任务），按 YouTube ID 合并原路径，不复制条目。结果 URL 可能随 HeyGen 保留策略失效，翻译状态和任务 ID 仍须保留以防重复扣费。
 
