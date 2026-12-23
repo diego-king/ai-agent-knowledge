@@ -362,6 +362,7 @@ Google Cloud 课程所属系列为 AI Builder Essentials，IBM 课程来自 IBM 
 | [Zamh36RWKz8](https://www.youtube.com/watch?v=Zamh36RWKz8) · Control Your Agent With Hooks | AWS Developers | 已翻译（用户确认） | 跳过重复翻译 |
 | [Fbr_Solax1w](https://www.youtube.com/watch?v=Fbr_Solax1w) · Introduction to Agent2Agent (A2A) Protocol | Google Cloud Tech | 已翻译（用户确认） | 跳过重复翻译 |
 | [_2uQUmZHmCA](https://www.youtube.com/watch?v=_2uQUmZHmCA) · How AI agent skills actually work (in 5 minutes) | Google Cloud Tech | 已翻译（用户确认） | 跳过重复翻译 |
+| [dWumWR3JK3o](https://www.youtube.com/watch?v=dWumWR3JK3o) · Foundations of Secure MCP: Architecture and Threat Model | Google Cloud Tech | 已翻译（用户确认） | 跳过重复翻译 |
 
 **未来操作规范**：新视频默认 `Not Translated`；提交后记录 `Submitted/Running` 和 HeyGen ID；确认成功后改为 `Translated` 并保存结果 URL；失败标记 `Failed`。每次更新先读取 main 最新文件，并检查 HeyGen 账号历史作品（包括非本次对话创建的任务），按 YouTube ID 合并原路径，不复制条目。结果 URL 可能随 HeyGen 保留策略失效，翻译状态和任务 ID 仍须保留以防重复扣费。
 
